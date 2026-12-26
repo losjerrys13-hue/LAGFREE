@@ -1,0 +1,30 @@
+# Chaves privadas e dados de conta Cloudflare WARP (NUNCA versionar)
+wgcf/wgcf-account.toml
+wgcf/wgcf-profile.conf
+configs/*.conf
+configs/servers/
+configs/*.yaml
+configs/*.log
+configs/_*.txt
+configs/_*.yaml
+configs/route-cache.json
+configs/ultimo-benchmark.csv
+lagfree-config.json
+
+# Binarios compilados, backups OTA e artefatos de release
+LAGFREE.exe
+LAGFREE.old*.exe
+LAGFREE.exe.bak
+LAGFREE.exe.new
+dist/
+app/_preview/
+
+# Binarios pesados de terceiros (fornecidos no LAGFREE-Setup.exe das Releases)
+Netch/
+downloads/
+wgcf/wgcf.exe
+
+# Temporarios do Windows
+Thumbs.db
+desktop.ini
+*.tmp
